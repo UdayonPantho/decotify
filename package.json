@@ -1,0 +1,20 @@
+{
+  "name": "decodify",
+  "version": "1.0.0",
+  "description": "DECODIFY: Echoes of the Lost Kingdom - 2D side-scrolling fantasy platformer",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "validate": "tsc --noEmit",
+    "check": "npm run validate && npm run build"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
